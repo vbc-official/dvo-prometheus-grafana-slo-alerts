@@ -1,0 +1,17 @@
+{
+  "name": "dvo-prometheus-grafana-slo-alerts",
+  "displayName": "SLO-Driven Monitoring with Prometheus, Grafana, and Low-Noise Alerts (Giám sát theo SLO với Prometheus, Grafana và cảnh báo ít nhiễu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-prometheus-grafana-slo-alerts",
+  "homepage": "https://github.com/vbc-official",
+  "description": "SLO-Driven Monitoring with Prometheus, Grafana, and Low-Noise Alerts | Giám sát theo SLO với Prometheus, Grafana và cảnh báo ít nhiễu - Thiết lập thu thập chỉ số Prometheus",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-prometheus-grafana-slo-alerts (Giám sát theo SLO với Prometheus, Grafana và cảnh báo ít nhiễu) to my current task",
+    "Validate inputs and checklist for dvo-prometheus-grafana-slo-alerts"
+  ]
+}
